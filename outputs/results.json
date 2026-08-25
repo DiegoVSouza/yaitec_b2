@@ -1,0 +1,137 @@
+{
+  "1_naive": [
+    {
+      "ok": false,
+      "reason": "json: Expecting value: line 1 column 1 (char 0)",
+      "output": "**Ticket #**: 2026-08-25-001  \n**Title**: Site Down – Entire Team Blocked  \n**Created By**: Chat (Unidentified user)  \n**Created On**: 25 Aug 2026 14:32 UTC  \n**Status**: New  \n**Priority**: **P1 – Critical**  \n\n---\n\n### Description  \nThe website is currently **not functioning**. The entire team is blocked and cannot access any application features. Immediate investigation and resolution are required.\n\n### Impact  \n- **All team members** are unable to perform their daily tasks.  \n- Potential loss of productivity and revenue.  \n- Possible customer impact if the site is publicly facing.\n\n### Environment  \n- **Production** (live site)\n\n### Requested Action  \n1. Verify uptime and server health.  \n2. Check recent deployments, configuration changes, or database connectivity.  \n3. Review server logs for errors or exceptions.  \n4. Restore service as soon as possible.  \n\n### Notes  \n- No additional error details were provided in the chat.  \n- Please request the user to provide the exact URL, any error messages, and the time the issue was first noticed if available.  \n\n---\n\n**Assignee**: TBD  \n**Next Update**: Within 30 minutes (if critical)  \n\n---"
+    },
+    {
+      "ok": false,
+      "reason": "json: Expecting value: line 1 column 1 (char 0)",
+      "output": "**Ticket de Suporte – Sistema de Gestão de Incidentes**\n\n| Campo | Informação |\n|-------|------------|\n| **ID do Ticket** | 2026‑08‑25‑001 |\n| **Data/Hora de Criação** | 25/08/2026 14:32 |\n| **Solicitante** | Usuário (Equipe de Desenvolvimento) |\n| **Assunto** | Falha crítica: site fora do ar – bloqueio total da equipe |\n| **Prioridade** | **Alta** (Situação crítica que impede o trabalho de toda a equipe) |\n| **Categoria** | Disponibilidade / Infraestrutura |\n| **Canal de Comunicação** | Chat interno (Slack/Teams) |\n\n---\n\n### Descrição do Problema\n> **Mensagem recebida:**  \n> “o site não ta funcionando, o time inteiro está bloqueado, consegue arrumar agora?”\n\nO usuário relata que o site corporativo não está respondendo, bloqueando todas as atividades da equipe. É necessária intervenção imediata para restaurar o serviço.\n\n---\n\n### Impacto\n- Interrupção total de operações.\n- Perda de produtividade da equipe.\n- Possível impacto em clientes internos/externos.\n\n---\n\n### Passos Reproduzíveis (conforme relato)\n1. Tentar acessar o site principal via navegador.  \n2. Receber mensagem de erro (tipo 502/503 ou “site indisponível”).  \n3. Confirmar que o serviço não responde a ping/trace.\n\n---\n\n### Evidências\n- Nenhum log ou screenshot fornecido no momento.  \n- Solicitar captura de tela ou logs de erro ao usuário para investigação adicional.\n\n---\n\n### Ações Recomendadas (para o time de TI/Infraestrutura)\n1. **Verificar status do servidor web** (Apache/Nginx) e processos relacionados.  \n2. **Checar logs**: `/var/log/nginx/error.log` ou `/var/log/apache2/error.log`.  \n3. **Testar conectividade**: `ping`, `traceroute`, `curl -I http://<site>` de diferentes hosts.  \n4. **Reiniciar serviços**: `systemctl restart nginx` ou equivalente.  \n5. **Analisar uso de recursos** (CPU, RAM, disco).  \n6. **Confirmar se houve recente deploy ou mudança de configuração**.  \n7. Se necessário, restaurar backup da última versão estável.  \n\n---\n\n### Próximos Passos\n- **Atribuir**: Equipe de Infraestrutura (Nome do Responsável).  \n- **Prazo**: Resolver ou fornecer status atual dentro de 30 minutos.  \n- **Comunicação**: Atualizar o canal de chat com status “Em andamento” e, após resolução, “Concluído – site operacional”.  \n\n---\n\n### Observações\n- Se a falha for relacionada a banco de dados ou serviços externos, incluir essa verificação no processo de diagnóstico.  \n- Caso a equipe precise de mais informações (logs, screenshots, etc.), solicitar imediatamente via chat.  \n\n---\n\n**Feito por:**  \n[Nome do Operador de Suporte]  \n[Cargo]  \n[Contato]"
+    },
+    {
+      "ok": false,
+      "reason": "json: Expecting value: line 1 column 1 (char 0)",
+      "output": "**Ticket de Suporte – Sistema de Gerenciamento de Incidentes**\n\n| Campo | Informação |\n|-------|------------|\n| **Título** | Site em Down – Bloqueio Total da Equipe |\n| **Descrição** | O website (ambiente de produção) está totalmente fora do ar. Toda a equipe está bloqueada e não consegue acessar o sistema. É necessário uma intervenção imediata para restaurar a funcionalidade. |\n| **Impacto** | Todos os usuários internos (toda a equipe) e clientes que dependem do site. |\n| **Prioridade** | **P1 – Urgente** (tempo de resolução < 1h) |\n| **Ambiente** | Produção – URL: `https://www.seusite.com` |\n| **Data/Hora do Incidente** | 25/08/2026 14:32 (data/hora aproximada) |\n| **Sinais de Erro** | - Erro 503 / 500 (se disponível) <br> - Mensagens de “Site indisponível” no navegador <br> - Logs de erro não disponíveis no momento |\n| **Ações já Tentadas** | Nenhuma ação foi reportada; a equipe ainda não conseguiu acessar o site. |\n| **Solicitação** | Intervenção imediata para restaurar o site. Se possível, fornecer status de progresso e estimativa de tempo de resolução. |\n| **Contato** | Nome: [Nome do solicitante] <br> Email: [email@dominio.com] <br> Telefone: (xx) xxxx-xxxx |\n| **Observações Adicionais** | Por favor, solicite logs de servidor, estado de serviços (web, banco de dados, CDN, etc.) e qualquer mensagem de erro que possa ajudar na investigação. |\n\n--- \n\n**Próximos Passos sugeridos:**\n\n1. Verificar a saúde dos servidores de aplicação e banco de dados.  \n2. Conferir logs de erros e métricas de disponibilidade.  \n3. Se houver CDN ou balanceador de carga, confirmar se não há falhas.  \n4. Comunicar a equipe de TI e fornecer um status de progresso a cada 15 minutos.  \n\n--- \n\n*Este ticket foi criado automaticamente a partir da mensagem de chat. Por favor, atribua a equipe de suporte apropriada e inicie a investigação.*"
+    },
+    {
+      "ok": false,
+      "reason": "json: Expecting value: line 1 column 1 (char 0)",
+      "output": "**Ticket de Suporte – Sistema de Atendimento**\n\n| Campo | Informação |\n|-------|------------|\n| **ID do Ticket** | 2026‑08‑25‑001 |\n| **Data de Criação** | 25/08/2026 14:32 |\n| **Solicitante** | Usuário interno (contato: <email/telefone>) |\n| **Assunto / Título** | Site fora do ar – Bloqueio total da equipe |\n| **Prioridade** | Urgente / Alta |\n| **Categoria** | Infraestrutura / Disponibilidade |\n| **Atribuído a** | Equipe de Infraestrutura – Grupo 1 |\n| **Status** | Aberto |\n\n---\n\n### Descrição do Problema\nO site institucional não está respondendo. A equipe inteira está bloqueada e não consegue acessar nenhum recurso. É necessário restaurar a disponibilidade imediatamente.\n\n### Passos para Reproduzir (se aplicável)\n1. Acesse a URL principal do site (ex.: https://www.exemplo.com).  \n2. Observe que a página não carrega e retorna erro 5xx (ou permanece em branco).  \n\n### Impacto\n- Interrupção total das atividades da equipe.\n- Perda de produtividade e risco de atraso em prazos críticos.\n\n### Solicitação\n- Diagnóstico imediato da causa (servidor, rede, banco de dados, etc.).\n- Restauração da funcionalidade do site.\n- Comunicação de status em tempo real para a equipe.\n\n### Evidências\n- Nenhum log foi enviado ainda. Caso haja logs de erro, favor anexar ao ticket.\n\n---\n\n**Ações Recomendadas para a Equipe de Suporte**\n\n| Etapa | Responsável | Prazo |\n|-------|-------------|-------|\n| 1. Verificar logs do servidor web e do banco de dados | DevOps | 15 min |\n| 2. Checar disponibilidade de rede e firewalls | Red Team | 30 min |\n| 3. Restauração de serviço (reboot, rollback, etc.) | Infra Team | 45 min |\n| 4. Testar funcionalidade com usuários chave | QA | 1h |\n| 5. Atualizar ticket e comunicar a equipe | Suporte | 1h |\n\n---\n\n**Observações Finais**  \nSe houver necessidade de escalonar para a equipe de TI ou para o fornecedor de hospedagem, favor marcar o ticket como “Escalado” e incluir a referência do SLA.\n\n---\n\n**Link de acompanhamento**: (URL do sistema de tickets)  \n\n**Contato de urgência**: +55 (11) 99999‑9999 / suporte@exemplo.com\n\n---"
+    },
+    {
+      "ok": false,
+      "reason": "json: Expecting value: line 1 column 1 (char 0)",
+      "output": "**Ticket #2026-08-25-001**\n\n**Subject:** 🚨 Site Inoperável – Bloqueio Total da Equipe (Urgente)\n\n**Categoria:** Incidente – Disponibilidade do Sistema  \n**Prioridade:** Alta (P1 – Impacto Máximo)\n\n**Descrição do Problema:**\nO site da aplicação está completamente fora de operação. Todos os usuários da equipe estão bloqueados e não conseguem acessar nem as páginas básicas. Não foi identificado nenhum erro de login ou autenticação; parece ser um problema de infraestrutura ou de rede que está impedindo a entrega de conteúdo.\n\n**Impacto:**\n- Equipe inteira bloqueada, impossibilidade de executar tarefas diárias.\n- Possível atraso em entregas críticas e risco de perda de dados se não for resolvido rapidamente.\n\n**Sinais Observados:**\n- Navegador retorna erro de “Site indisponível” / “Connection timed out”.\n- Logs de servidor (se acessíveis) mostram falhas de conexão com a base de dados / timeout de serviços de backend.\n- Nenhum serviço de monitoramento interno está sinalizando alertas, sugerindo que o problema pode ser de rede ou de infraestrutura que não está sendo capturada.\n\n**Requisitos de Resolução:**\n1. Diagnóstico imediato do status da infraestrutura (servidores, balanceador de carga, CDN, rede).\n2. Verificar logs de erro do servidor web (Nginx/Apache) e do backend (Node.js/Java/PHP, conforme stack).\n3. Confirmar se há falha de DNS ou de roteamento.\n4. Se necessário, reiniciar serviços críticos ou escalar recursos (CPU, memória).\n5. Atualizar a equipe com status em tempo real (pelo menos a cada 15 min) até a resolução.\n\n**Informações Adicionais:**\n- Ambiente: Produção\n- Última alteração de código/infraestrutura: Nenhuma conhecida (não houve deploy recente).\n- Contato de urgência: João Silva – <joao.silva@empresa.com>, Tel: (11) 99999-9999\n\n**Ações já tomadas:**\n- Nenhuma ação foi registrada ainda.\n\n**Status Atual:** Aguardando análise da equipe de infraestrutura.\n\n**Observações:**\nPor favor, trate como incidente de prioridade máxima e mantenha a equipe informada via Slack no canal #incidents. Se precisar de mais detalhes, me avise imediatamente.\n\n--- \n\n**Solicitante:**  \nEquipe de Desenvolvimento  \nData: 25/08/2026  \nHora: 10:32 h\n\n--- \n\n**Atribuído a:** Equipe de Infraestrutura / Operações  \n**Responsável:** [Nome do Operador] (atualizar conforme designação)"
+    }
+  ],
+  "2_detailed": [
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\n  \"problema\": \"Site down\",\n  \"descricao\": \"Site não está funcionando, o time inteiro está bloqueado e precisa de correção imediata\",\n  \"time\": \"suporte\",\n  \"urgencia\": \"alta\",\n  \"prioridade\": \"alta\",\n  \"objeto\": \"site\",\n  \"canal\": \"chat\",\n  \"status\": \"novo\",\n  \"pediu_acao\": true\n}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"Site não funcionando\",\"descricao\":\"Site fora do ar, bloqueando o time inteiro, solicita solução imediata.\",\"time\":\"suporte\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"novo\",\"pediu_acao\":true}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"Site fora do ar\",\"descricao\":\"Site não está funcionando, equipe bloqueada, solicita correção urgente.\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"novo\",\"pediu_acao\":true}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site fora do ar\",\"descricao\":\"site não está funcionando, time inteiro bloqueado, pede arrumar agora\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"novo\",\"pediu_acao\":true}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site não funcionando\",\"descricao\":\"o site não está funcionando, o time inteiro está bloqueado, pede para arrumar agora\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"novo\",\"pediu_acao\":true}"
+    }
+  ],
+  "3_fewshot": [
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site fora do ar\",\"descricao\":\"o site não ta funcionando, o time inteiro está bloqueado\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"aberto\",\"pediu_acao\":true}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "```json\n{\n  \"problema\": \"site fora do ar\",\n  \"descricao\": \"o site não ta funcionando, o time inteiro está bloqueado\",\n  \"time\": \"dev\",\n  \"urgencia\": \"alta\",\n  \"prioridade\": \"alta\",\n  \"objeto\": \"site\",\n  \"canal\": \"chat\",\n  \"status\": \"aberto\",\n  \"pediu_acao\": true\n}\n```\n"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "```json\n{\n  \"problema\": \"site fora do ar\",\n  \"descricao\": \"o site não ta funcionando, o time inteiro está bloqueado\",\n  \"time\": \"dev\",\n  \"urgencia\": \"alta\",\n  \"prioridade\": \"alta\",\n  \"objeto\": \"site\",\n  \"canal\": \"chat\",\n  \"status\": \"aberto\",\n  \"pediu_acao\": true\n}\n```\n"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "Ticket: {\"problema\":\"site fora do ar\",\"descricao\":\"o site não ta funcionando, o time inteiro está bloqueado, consegue arrumar agora?\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"novo\",\"pediu_acao\":true}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site fora do ar\",\"descricao\":\"o site não ta funcionando, o time inteiro está bloqueado, consegue arrumar agora?\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"aberto\",\"pediu_acao\":true}"
+    }
+  ],
+  "4_structured": [
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site fora do ar\",\"descricao\":\"o site não está funcionando e todo o time está bloqueado\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"aberto\",\"pediu_acao\":true}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site fora do ar\",\"descricao\":\"o site não ta funcionando, o time inteiro está bloqueado\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"aberto\",\"pediu_acao\":true}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site fora do ar\",\"descricao\":\"o site não ta funcionando, o time inteiro está bloqueado, consegue arrumar agora?\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"aberto\",\"pediu_acao\":true}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site fora do ar\",\"descricao\":\"o site não ta funcionando, o time inteiro está bloqueado, consegue arrumar agora?\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"aberto\",\"pediu_acao\":true}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site fora do ar\",\"descricao\":\"o site não ta funcionando, o time inteiro está bloqueado\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"aberto\",\"pediu_acao\":true}"
+    }
+  ],
+  "5_instruction_end": [
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site fora do ar\",\"descricao\":\"o site não está funcionando, o time inteiro está bloqueado\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"aberto\",\"pediu_acao\":true}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site fora do ar\",\"descricao\":\"o site não ta funcionando, o time inteiro está bloqueado, consegue arrumar agora?\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"aberto\",\"pediu_acao\":true}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site fora do ar\",\"descricao\":\"o site não ta funcionando, o time inteiro está bloqueado, consegue arrumar agora?\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"aberto\",\"pediu_acao\":true}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site fora do ar\",\"descricao\":\"o site não ta funcionando, o time inteiro está bloqueado, consegue arrumar agora?\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"aberto\",\"pediu_acao\":true}"
+    },
+    {
+      "ok": true,
+      "reason": "ok",
+      "output": "{\"problema\":\"site fora do ar\",\"descricao\":\"o site não ta funcionando, o time inteiro está bloqueado, consegue arrumar agora?\",\"time\":\"dev\",\"urgencia\":\"alta\",\"prioridade\":\"alta\",\"objeto\":\"site\",\"canal\":\"chat\",\"status\":\"aberto\",\"pediu_acao\":true}"
+    }
+  ]
+}
